@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bee - Experte Musique</title>
+    <!-- Le lien vers le CSS que Flask chargera -->
+    <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+
+    <div class="app-container">
+        
+        <!-- HAUT : L'Avatar de Bee -->
+        <section class="avatar-section">
+            <div class="avatar-container">
+                <!-- L'image de repos locale -->
+                <img src="/static/img/avatar_bee.png" alt="Avatar de Bee" id="bee-avatar" class="avatar-image">
+            
+            <h1 class="bee-title">Bee</h1>
+            <p class="bee-subtitle">Ton experte musicale</p>
+            <div id="voice-visualizer" class="hidden">
+                <span>Écoute en cours... 🎵</span>
+            </div>
+        </section>
+
+        <!-- BAS : Le Fil de discussion -->
+        <section class="chat-section">
+            
+            <!-- Historique des messages -->
+            <div id="chat-box" class="chat-history">
+                <div class="message bee-message">
+                    Salut ! Je suis Bee. Prêt(e) à parler Pop, R&B, Afro et Hip-Hop ?
+                </div>
+            </div>
+
+            <!-- Barre de saisie tout en bas -->
+            <div class="input-area">
+                <button id="mic-btn" class="control-btn mic" title="Parler à Bee">🎤</button>
+                <input type="text" id="user-input" placeholder="Écris ton message ici..." autocomplete="off">
+                <button id="send-btn" class="control-btn send">Envoyer</button>
+            </div>
+
+        </section>
+
+    </div>
+
+    <!-- Le futur script JS -->
+    <script src="/static/js/main.js"></script>
+</body>
+</html>
